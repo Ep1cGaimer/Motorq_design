@@ -1,0 +1,1 @@
+{"vehicle_id":"video-cmd-vehicle","rule_id":"video-cmd-speed-rule","name":"CMD demo speed rule","expression":{">=":[{"var":"speed"},80]},"required_fields":["speed"],"cooldown_seconds":60,"priority":10}
